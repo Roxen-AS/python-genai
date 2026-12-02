@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.7.1](https://github.com/googleapis/python-genai/compare/v3.7.0...v3.7.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* Preserve Candidate.finishMessage in Gemini Developer API responses ([61afc27](https://github.com/googleapis/python-genai/commit/61afc2719e6c42cde1477b8f37421c030eca8ec0))
+
 ## [3.6.1](https://github.com/googleapis/python-genai/compare/v3.6.0...v3.6.1) (2026-11-18)
 
 
